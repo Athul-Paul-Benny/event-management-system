@@ -1,0 +1,18 @@
+<h2>My Registered Events</h2>
+
+<div class="dashboard-container">
+
+<div *ngIf="events.length === 0">
+No events registered yet
+</div>
+
+<ul>
+
+<li *ngFor="let event of events">
+<b>{{event.name}}</b><br>
+{{event.date}} | {{event.location}} | ₹{{event.price}}
+</li>
+
+</ul>
+
+</div>

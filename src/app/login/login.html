@@ -1,0 +1,19 @@
+<h2>Account Login</h2>
+
+<div class="login-form">
+
+<label>Email</label>
+<input type="email" #email>
+
+<label>Password</label>
+<input type="password" #password>
+
+<button (click)="login(email.value, password.value)">Login</button>
+
+<p style="text-align:center;margin-top:10px;">OR</p>
+
+<button (click)="register(email.value, password.value)">
+Create Account
+</button>
+
+</div>

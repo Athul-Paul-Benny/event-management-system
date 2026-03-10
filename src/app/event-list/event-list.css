@@ -1,0 +1,39 @@
+.events-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:30px;
+}
+
+.event-card{
+background:white;
+width:240px;
+padding:20px;
+border-radius:12px;
+box-shadow:0px 4px 12px rgba(0,0,0,0.1);
+text-align:center;
+transition:transform 0.2s;
+}
+
+.event-card:hover{
+transform:translateY(-6px);
+}
+
+.event-card h3{
+color:#1e293b;
+margin-bottom:10px;
+}
+
+.event-card p{
+margin:5px 0;
+}
+
+.event-card button{
+margin-top:12px;
+background:#22c55e;
+}
+
+.event-card button:hover{
+background:#15803d;
+}

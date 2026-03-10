@@ -1,0 +1,19 @@
+<h2>Upcoming Events</h2>
+
+<div class="events-container">
+
+<div class="event-card" *ngFor="let event of events">
+
+<h3>{{event.name}}</h3>
+
+<p><b>Date:</b> {{event.date}}</p>
+
+<p><b>Location:</b> {{event.location}}</p>
+
+<p><b>Price:</b> ₹{{event.price}}</p>
+
+<button (click)="register(event)">Register</button>
+
+</div>
+
+</div>
